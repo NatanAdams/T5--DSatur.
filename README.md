@@ -122,3 +122,7 @@ Coloracao valida: true
 ## Video explicativo
 
 Link do video explicativo: https://youtu.be/luuTKPfSfWA
+
+
+##Tecnologia usada:
+IntelliJ versão JDK 24
